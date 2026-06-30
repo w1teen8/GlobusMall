@@ -1,0 +1,41 @@
+{
+  "name": "Globus Mall Kyiv",
+  "short_name": "GlobusMall",
+  "description": "Торговий центр Globus Mall — навігація, паркінг, новини. майдан Незалежності, 1, Київ",
+  "start_url": "/GlobusMall/",
+  "scope": "/GlobusMall/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#05050E",
+  "theme_color": "#D4AF37",
+  "lang": "uk",
+  "categories": ["shopping", "navigation"],
+  "icons": [
+    {
+      "src": "/GlobusMall/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Навігація",
+      "short_name": "Маршрут",
+      "url": "/GlobusMall/#/navigation",
+      "description": "Знайти магазин і прокласти маршрут"
+    },
+    {
+      "name": "Паркінг",
+      "short_name": "Паркінг",
+      "url": "/GlobusMall/#/parking",
+      "description": "Перевірити місця та запаркуватись"
+    },
+    {
+      "name": "Новини",
+      "short_name": "Новини",
+      "url": "/GlobusMall/#/news",
+      "description": "Акції та події торгового центру"
+    }
+  ]
+}
