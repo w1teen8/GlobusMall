@@ -1,0 +1,41 @@
+{
+  "name": "GlobusMall — Твій світ покупок",
+  "short_name": "GlobusMall",
+  "description": "Офіційний мобільний застосунок торгового центру GlobusMall: навігація по поверхах, акції, новини та паркінг. Площа Незалежності, 1, Київ",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#14163A",
+  "theme_color": "#14163A",
+  "lang": "uk",
+  "categories": ["shopping", "navigation"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Навігація",
+      "short_name": "Маршрут",
+      "url": "/navigation",
+      "description": "Знайти магазин і побудувати маршрут"
+    },
+    {
+      "name": "Паркінг",
+      "short_name": "Паркінг",
+      "url": "/parking",
+      "description": "Перевірити вільні місця та запаркуватися"
+    },
+    {
+      "name": "Новини",
+      "short_name": "Новини",
+      "url": "/news",
+      "description": "Акції та події торгового центру"
+    }
+  ]
+}

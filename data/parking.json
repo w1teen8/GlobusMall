@@ -1,0 +1,5 @@
+[
+  { "id": "p1", "name": "P1", "label": "Рівень -1", "total": 220, "free": 64, "evChargers": 8, "evFree": 3 },
+  { "id": "p2", "name": "P2", "label": "Рівень -2", "total": 260, "free": 112, "evChargers": 6, "evFree": 5 },
+  { "id": "p3", "name": "P3", "label": "Рівень -3", "total": 260, "free": 187, "evChargers": 4, "evFree": 4 }
+]

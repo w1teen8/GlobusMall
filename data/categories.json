@@ -1,0 +1,10 @@
+[
+  { "id": "clothing", "name": "Одяг", "emoji": "👕" },
+  { "id": "shoes", "name": "Взуття", "emoji": "👟" },
+  { "id": "cosmetics", "name": "Косметика", "emoji": "💄" },
+  { "id": "restaurants", "name": "Ресторани", "emoji": "🍔" },
+  { "id": "cafe", "name": "Кафе", "emoji": "☕" },
+  { "id": "electronics", "name": "Електроніка", "emoji": "📱" },
+  { "id": "entertainment", "name": "Розваги", "emoji": "🎮" },
+  { "id": "supermarket", "name": "Супермаркет", "emoji": "🛒" }
+]

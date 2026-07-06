@@ -1,0 +1,11 @@
+{
+  "name": "GlobusMall",
+  "tagline": "Твій світ покупок",
+  "address": "Україна, м. Київ, площа Незалежності, 1",
+  "phone": "+380 44 123 45 67",
+  "wifiSsid": "GlobusMall_Free",
+  "wifiPassword": "globus2026",
+  "hours": { "open": "10:00", "close": "22:00" },
+  "coordinates": { "lat": 50.450001, "lng": 30.523399 },
+  "social": { "instagram": "globusmall", "telegram": "globusmall" }
+}
